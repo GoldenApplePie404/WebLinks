@@ -1,15 +1,15 @@
 {
-  "generated_at": 1796550479100,
+  "generated_at": 1796640841950,
   "repos": {
     "microsoft/vscode": {
-      "fetched_at": 1796550479100,
+      "fetched_at": 1796640841950,
       "data": {
         "full_name": "microsoft/vscode",
         "html_url": "https://github.com/microsoft/vscode",
         "description": "Visual Studio Code",
-        "stargazers_count": 195505,
-        "forks_count": 46387,
-        "open_issues_count": 21896,
+        "stargazers_count": 195775,
+        "forks_count": 44030,
+        "open_issues_count": 21937,
         "language": "TypeScript",
         "topics": [
           "editor",
@@ -18,20 +18,20 @@
           "typescript",
           "visual-studio-code"
         ],
-        "pushed_at": "2026-12-06T09:33:06Z",
+        "pushed_at": "2026-12-07T10:50:24Z",
         "archived": false,
         "license": "MIT"
       }
     },
     "tailwindlabs/tailwindcss": {
-      "fetched_at": 1796550479100,
+      "fetched_at": 1796640841950,
       "data": {
         "full_name": "tailwindlabs/tailwindcss",
         "html_url": "https://github.com/tailwindlabs/tailwindcss",
         "description": "A utility-first CSS framework for rapid UI development.",
-        "stargazers_count": 99158,
-        "forks_count": 6350,
-        "open_issues_count": 130,
+        "stargazers_count": 99196,
+        "forks_count": 6348,
+        "open_issues_count": 133,
         "language": "TypeScript",
         "topics": [
           "css",
@@ -48,34 +48,34 @@
       }
     },
     "rust-lang/rust": {
-      "fetched_at": 1796550479100,
+      "fetched_at": 1796640841950,
       "data": {
         "full_name": "rust-lang/rust",
         "html_url": "https://github.com/rust-lang/rust",
         "description": "Empowering everyone to build reliable and efficient software.",
-        "stargazers_count": 122433,
-        "forks_count": 16647,
-        "open_issues_count": 12651,
+        "stargazers_count": 122534,
+        "forks_count": 16649,
+        "open_issues_count": 12685,
         "language": "Rust",
         "topics": [
           "compiler",
           "language",
           "rust"
         ],
-        "pushed_at": "2026-12-06T09:44:19Z",
+        "pushed_at": "2026-12-07T10:45:53Z",
         "archived": false,
         "license": "Apache-2.0"
       }
     },
     "ollama/ollama": {
-      "fetched_at": 1796550479100,
+      "fetched_at": 1796640841950,
       "data": {
         "full_name": "ollama/ollama",
         "html_url": "https://github.com/ollama/ollama",
         "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-        "stargazers_count": 189308,
-        "forks_count": 19430,
-        "open_issues_count": 4988,
+        "stargazers_count": 189439,
+        "forks_count": 19450,
+        "open_issues_count": 5004,
         "language": "Go",
         "topics": [
           "deepseek",
@@ -93,20 +93,20 @@
           "ollama",
           "qwen"
         ],
-        "pushed_at": "2026-12-05T03:00:09Z",
+        "pushed_at": "2026-12-07T05:28:56Z",
         "archived": false,
         "license": "MIT"
       }
     },
     "godotengine/godot": {
-      "fetched_at": 1796550479100,
+      "fetched_at": 1796640841950,
       "data": {
         "full_name": "godotengine/godot",
         "html_url": "https://github.com/godotengine/godot",
         "description": "Godot Engine – Multi-platform 2D and 3D game engine",
-        "stargazers_count": 121575,
-        "forks_count": 27808,
-        "open_issues_count": 19275,
+        "stargazers_count": 121660,
+        "forks_count": 27824,
+        "open_issues_count": 19291,
         "language": "C++",
         "topics": [
           "game-development",
@@ -123,14 +123,14 @@
       }
     },
     "yt-dlp/yt-dlp": {
-      "fetched_at": 1796550479100,
+      "fetched_at": 1796640841950,
       "data": {
         "full_name": "yt-dlp/yt-dlp",
         "html_url": "https://github.com/yt-dlp/yt-dlp",
         "description": "A feature-rich command-line audio/video downloader",
-        "stargazers_count": 213283,
-        "forks_count": 18947,
-        "open_issues_count": 2753,
+        "stargazers_count": 213542,
+        "forks_count": 18981,
+        "open_issues_count": 2746,
         "language": "Python",
         "topics": [
           "cli",
@@ -141,20 +141,20 @@
           "youtube-downloader",
           "yt-dlp"
         ],
-        "pushed_at": "2026-12-06T01:08:49Z",
+        "pushed_at": "2026-12-06T23:03:52Z",
         "archived": false,
         "license": "Unlicense"
       }
     },
     "ohmyzsh/ohmyzsh": {
-      "fetched_at": 1796550479100,
+      "fetched_at": 1796640841950,
       "data": {
         "full_name": "ohmyzsh/ohmyzsh",
         "html_url": "https://github.com/ohmyzsh/ohmyzsh",
         "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
-        "stargazers_count": 191166,
-        "forks_count": 27042,
-        "open_issues_count": 90,
+        "stargazers_count": 191221,
+        "forks_count": 27039,
+        "open_issues_count": 92,
         "language": "Shell",
         "topics": [
           "cli",
@@ -173,35 +173,35 @@
           "zsh",
           "zsh-configuration"
         ],
-        "pushed_at": "2026-12-04T20:28:46Z",
+        "pushed_at": "2026-12-06T12:52:03Z",
         "archived": false,
         "license": "MIT"
       }
     },
     "torvalds/linux": {
-      "fetched_at": 1796550479100,
+      "fetched_at": 1796640841950,
       "data": {
         "full_name": "torvalds/linux",
         "html_url": "https://github.com/torvalds/linux",
         "description": "Linux kernel source tree",
-        "stargazers_count": 257291,
-        "forks_count": 67108,
+        "stargazers_count": 257621,
+        "forks_count": 67180,
         "open_issues_count": 3,
         "language": "C",
         "topics": [],
-        "pushed_at": "2026-12-06T02:33:47Z",
+        "pushed_at": "2026-12-06T22:40:18Z",
         "archived": false,
         "license": "NOASSERTION"
       }
     },
     "pytorch/pytorch": {
-      "fetched_at": 1796550479100,
+      "fetched_at": 1796640841950,
       "data": {
         "full_name": "pytorch/pytorch",
         "html_url": "https://github.com/pytorch/pytorch",
         "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
-        "stargazers_count": 105998,
-        "forks_count": 30704,
+        "stargazers_count": 106039,
+        "forks_count": 30708,
         "open_issues_count": 19216,
         "language": "Python",
         "topics": [
@@ -214,36 +214,36 @@
           "python",
           "tensor"
         ],
-        "pushed_at": "2026-12-06T08:50:38Z",
+        "pushed_at": "2026-12-07T10:50:30Z",
         "archived": false,
         "license": "NOASSERTION"
       }
     },
     "vuejs/core": {
-      "fetched_at": 1796550479100,
+      "fetched_at": 1796640841950,
       "data": {
         "full_name": "vuejs/core",
         "html_url": "https://github.com/vuejs/core",
         "description": "🖖 Vue.js is a progressive, incrementally-adoptable JavaScript framework for building UI on the web.",
-        "stargazers_count": 55287,
-        "forks_count": 9311,
-        "open_issues_count": 958,
+        "stargazers_count": 55311,
+        "forks_count": 9312,
+        "open_issues_count": 969,
         "language": "TypeScript",
         "topics": [],
-        "pushed_at": "2026-12-06T06:22:11Z",
+        "pushed_at": "2026-12-07T08:50:53Z",
         "archived": false,
         "license": "MIT"
       }
     },
     "luanti-org/luanti": {
-      "fetched_at": 1796550479100,
+      "fetched_at": 1796640841950,
       "data": {
         "full_name": "luanti-org/luanti",
         "html_url": "https://github.com/luanti-org/luanti",
         "description": "Luanti (formerly Minetest) is an open source voxel game-creation platform with easy modding and game creation",
-        "stargazers_count": 13938,
-        "forks_count": 2555,
-        "open_issues_count": 1491,
+        "stargazers_count": 13941,
+        "forks_count": 2557,
+        "open_issues_count": 1490,
         "language": "C++",
         "topics": [
           "c-plus-plus",
@@ -255,20 +255,20 @@
           "voxel",
           "voxel-engine"
         ],
-        "pushed_at": "2026-12-05T20:01:20Z",
+        "pushed_at": "2026-12-06T16:03:03Z",
         "archived": false,
         "license": "NOASSERTION"
       }
     },
     "ziglang/zig": {
-      "fetched_at": 1796550479100,
+      "fetched_at": 1796640841950,
       "data": {
         "full_name": "ziglang/zig",
         "html_url": "https://github.com/ziglang/zig",
         "description": "Moved to Codeberg",
-        "stargazers_count": 43580,
+        "stargazers_count": 43614,
         "forks_count": 3110,
-        "open_issues_count": 2599,
+        "open_issues_count": 2593,
         "language": "Zig",
         "topics": [
           "compiler",
@@ -281,14 +281,14 @@
       }
     },
     "f/prompts.chat": {
-      "fetched_at": 1796550479100,
+      "fetched_at": 1796640841950,
       "data": {
         "full_name": "f/prompts.chat",
         "html_url": "https://github.com/f/prompts.chat",
         "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-        "stargazers_count": 179342,
-        "forks_count": 22799,
-        "open_issues_count": 102,
+        "stargazers_count": 179400,
+        "forks_count": 22806,
+        "open_issues_count": 103,
         "language": "MDX",
         "topics": [
           "ai",
@@ -310,7 +310,7 @@
           "prompts-chat",
           "typescript"
         ],
-        "pushed_at": "2026-12-06T07:14:06Z",
+        "pushed_at": "2026-12-07T07:01:52Z",
         "archived": false,
         "license": "NOASSERTION"
       }
